@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "postcards": [
+    {
+      "id": "seed-post-office",
+      "name": "生日邮局",
+      "message": "正浩，19岁生日快乐。愿新的一岁，所求皆如愿，所行皆坦途。",
+      "variant": 0,
+      "createdAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "seed-the-wind",
+      "name": "今天的风",
+      "message": "愿你永远有蛋糕吃，有觉睡，有人爱，也永远有勇气去过想要的生活。",
+      "variant": 1,
+      "createdAt": "2026-11-30T00:00:01.000Z",
+      "updatedAt": "2026-11-30T00:00:01.000Z"
+    },
+    {
+      "id": "seed-a-star",
+      "name": "一颗星星",
+      "message": "19岁的你，请继续闪闪发光。我们会一直在你看得见的地方。",
+      "variant": 2,
+      "createdAt": "2026-11-30T00:00:02.000Z",
+      "updatedAt": "2026-11-30T00:00:02.000Z"
+    }
+  ]
+}

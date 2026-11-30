@@ -1,0 +1,6 @@
+node_modules/
+data/postcards.json
+data/*.tmp
+.DS_Store
+Thumbs.db
+.env

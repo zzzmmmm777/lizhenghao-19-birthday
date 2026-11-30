@@ -1,0 +1,13 @@
+{
+  "name": "lizhenghao-19th-birthday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A birthday cake and shared postcard guestbook for Li Zhenghao's 19th birthday.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

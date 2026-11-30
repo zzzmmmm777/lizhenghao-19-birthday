@@ -1,0 +1,8 @@
+_qa
+.git
+.gitignore
+node_modules
+data/postcards.json
+data/*.tmp
+*.log
+.DS_Store

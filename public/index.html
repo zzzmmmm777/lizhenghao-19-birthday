@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="robots" content="noindex, nofollow">
+  <title>祝李正浩19岁生日快乐 · 十九号生日邮局</title>
+  <meta name="description" content="今天是李正浩的19岁生日。吹灭蛋糕上的蜡烛，把你想对他说的话写在明信片上。">
+  <meta property="og:title" content="祝李正浩19岁生日快乐">
+  <meta property="og:description" content="今天是他的生日，请为他留下一句你最想和他说的话吧。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261204h">
+</head>
+<body>
+  <a class="skip-link" href="#stage">跳到生日现场</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="page-frame" aria-hidden="true"></div>
+
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+  <div class="celebration-flash" id="celebrationFlash" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="post-office-mark" href="/" aria-label="李正浩的生日邮局">
+      <span class="mark-stamp" aria-hidden="true">19</span>
+      <span class="mark-copy">
+        <strong>李正浩的生日邮局</strong>
+        <small>THE 19TH BIRTHDAY POST OFFICE</small>
+      </span>
+    </a>
+    <p class="head-center">A LITTLE PARTY FOR A BIG YEAR</p>
+    <p class="head-date">
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="播放背景音乐" aria-pressed="false" title="背景音乐：瑞幸咖啡">
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <path class="note" d="M7.2 14.2V4.8L15 3.2v8.9"/>
+          <circle class="note-dot" cx="5.3" cy="15" r="2.2"/>
+          <circle class="note-dot" cx="13.1" cy="12.8" r="2.2"/>
+          <path class="sound-slash" d="M3.5 3.5l13 13"/>
+        </svg>
+      </button>
+      <span>12.04</span><i></i><span>2026</span>
+    </p>
+  </header>
+
+  <main class="experience" id="stage">
+    <div class="scene" aria-hidden="true">
+      <div class="scene-nebula nebula-one"></div>
+      <div class="scene-nebula nebula-two"></div>
+      <div class="giant-number">19</div>
+      <div class="star-field" id="starField"></div>
+      <div class="floor-glow"></div>
+      <p class="margin-note margin-left">A CAKE, A WISH<br>AND ALL OUR WORDS</p>
+      <p class="margin-note margin-right">FOR LI ZHENGHAO<br>ON HIS 19TH</p>
+      <span class="floating-confetti confetti-a"></span>
+      <span class="floating-confetti confetti-b"></span>
+      <span class="floating-confetti confetti-c"></span>
+    </div>
+
+    <section class="stage-shell" aria-label="李正浩的十九岁生日">
+      <div class="stage-head">
+        <div class="birthday-head" id="birthdayHead">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>HAPPY BIRTHDAY · LI ZHENGHAO</p>
+          <h1 class="birthday-title">
+            <span class="title-line title-line-one"><span>祝</span><strong>李正浩</strong></span>
+            <span class="title-line title-line-two"><span class="age-number">19</span><span>岁生日快乐</span></span>
+          </h1>
+          <p class="birthday-sub">十九根蜡烛，一个属于他的夜晚。<br>替他吹灭蜡烛，再留下一句想说的话。</p>
+        </div>
+
+        <div class="postcard-head" id="postcardHead" aria-hidden="true">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>THE CANDLES ARE OUT · THE POST OFFICE IS OPEN</p>
+          <h2>今天是他的生日</h2>
+          <p class="postcard-prompt">请为他留下一句你最想和他说的话吧</p>
+        </div>
+      </div>
+
+      <div class="cake-zone">
+        <div class="cake-halo" aria-hidden="true"></div>
+        <div class="cake-table" aria-hidden="true"></div>
+
+        <div class="cake" id="cake" role="img" aria-label="一个插着金色19数字亚克力牌、点缀樱桃和蓝莓的生日蛋糕，上面有19根点燃的蜡烛和几枚会动的小插牌">
+          <div class="cake-plate" aria-hidden="true"></div>
+
+          <div class="tier tier-bottom" aria-hidden="true">
+            <span class="tier-cap"></span>
+            <span class="tier-icing"></span>
+            <span class="tier-sheen"></span>
+            <span class="flake flake-one"></span>
+            <span class="flake flake-two"></span>
+            <span class="tier-pearls"></span>
+          </div>
+
+          <div class="tier tier-middle" aria-hidden="true">
+            <span class="tier-cap"></span>
+            <span class="tier-icing"></span>
+            <span class="tier-sheen"></span>
+            <span class="flake flake-three"></span>
+            <span class="flake flake-four"></span>
+            <span class="tier-pearls"></span>
+          </div>
+
+          <div class="tier tier-top" aria-hidden="true">
+            <span class="tier-cap"></span>
+            <span class="tier-icing"></span>
+            <span class="tier-sheen"></span>
+            <span class="tier-pearls"></span>
+            <div class="candles" id="candles"></div>
+          </div>
+
+          <div class="fruit-garland" id="fruitGarland" aria-hidden="true"></div>
+
+          <div class="topper-nineteen" aria-hidden="true">
+            <span class="acril-stick"></span>
+            <span class="acrylic-19">19</span>
+            <span class="topper-glint"></span>
+          </div>
+
+          <div class="cake-pick pick-plane" aria-hidden="true">
+            <span class="pick-stick"></span>
+            <span class="pick-object plane-object"></span>
+            <span class="plane-trail">
+              <svg viewBox="0 0 82 38" aria-hidden="true">
+                <path d="M3 30C17 8 44 3 77 17"/>
+              </svg>
+            </span>
+          </div>
+
+          <div class="cake-pick pick-star" aria-hidden="true">
+            <span class="pick-stick"></span>
+            <span class="pick-object star-object"></span>
+            <span class="pick-spark spark-one"></span>
+            <span class="pick-spark spark-two"></span>
+          </div>
+
+          <div class="cake-pick pick-disco" aria-hidden="true">
+            <span class="pick-stick"></span>
+            <span class="pick-object disco-object"></span>
+            <span class="pick-spark spark-three"></span>
+          </div>
+        </div>
+
+        <div class="postcard-stage" id="postcardStage" aria-hidden="true">
+          <div class="deck-glow" aria-hidden="true"></div>
+
+          <div class="deck-shell">
+            <div class="deck-aura" aria-hidden="true"><i></i><i></i></div>
+            <div class="deck" id="deck" role="group" aria-roledescription="可左右滑动的明信片轮播" aria-label="生日明信片，左右滑动切换"></div>
+          </div>
+
+          <div class="deck-bar">
+            <p class="deck-count" id="deckCount" aria-live="polite">正在取出明信片…</p>
+            <div class="deck-actions">
+              <button class="text-button" id="editCard" type="button">编辑这张明信片</button>
+              <button class="button button-gold" id="addCard" type="button">
+                写一张新明信片
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="deck-hint">左右滑动翻阅 · 只有写下明信片的人可以修改。</p>
+          <p class="swipe-reminder">可以往右划 <span aria-hidden="true">→</span></p>
+          <p class="deck-status"><span class="status-dot" id="statusDot"></span><span id="storageStatus">正在连接留言墙…</span></p>
+        </div>
+      </div>
+
+      <div class="pre-actions" id="preActions">
+        <button class="blow-button" id="blowButton" type="button">
+          <span class="blow-flame" aria-hidden="true">
+            <svg viewBox="0 0 32 42"><path d="M16 2c1 9 11 13 11 26 0 9-5 14-11 14S5 37 5 28C5 16 13 13 16 2Z"/><path class="flame-inner" d="M16 21c1 5 6 7 6 14 0 5-3 8-6 8s-6-3-6-8c0-6 4-9 6-14Z"/></svg>
+          </span>
+          <span>吹灭蜡烛</span>
+          <span class="blow-spark" aria-hidden="true">✦</span>
+        </button>
+        <p class="pre-note">19 根蜡烛都亮着 · 点一下，愿望就开始</p>
+        <button class="skip-link-button" id="skipToPostcards" type="button" hidden>已有明信片，直接去看看</button>
+      </div>
+
+      <div class="stage-foot">
+        <span>LI ZHENGHAO · 19</span>
+        <span class="stage-foot-center">MADE OF CANDLES, CONFETTI &amp; WORDS</span>
+        <button class="replay-button" id="replayButton" type="button" hidden>重新点蜡烛</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-copy">
+      <p class="footer-kicker">THE 19TH BIRTHDAY POST OFFICE</p>
+      <p class="footer-line">每一张明信片，都是一份到场的心意。</p>
+    </div>
+    <div class="footer-right">
+      <span id="footerStorage">留言墙正在准备</span>
+      <span class="footer-rule" aria-hidden="true"></span>
+      <span>2026 · MADE FOR LI ZHENGHAO</span>
+    </div>
+  </footer>
+
+  <dialog class="editor" id="editor" aria-labelledby="editorTitle">
+    <div class="editor-paper">
+      <button class="editor-close" id="editorClose" type="button" aria-label="关闭明信片编辑器">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+
+      <form class="editor-form" id="editorForm" novalidate>
+        <div class="editor-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>WRITE A POSTCARD</p>
+          <h2 id="editorTitle">写一张明信片</h2>
+          <p class="editor-sub" id="editorSub">把想对正浩说的话写在这里，它会出现在蛋糕上。</p>
+
+          <label class="field-label" for="nameInput">你的名字 <span>选填</span></label>
+          <input class="text-input" id="nameInput" name="name" type="text" maxlength="16" autocomplete="name" placeholder="一位朋友">
+
+          <label class="field-label" for="messageInput">想对他说的话 <span>最多 100 字</span></label>
+          <textarea class="message-input" id="messageInput" name="message" rows="4" maxlength="100" placeholder="正浩，19岁生日快乐。愿你……" required></textarea>
+          <div class="char-row"><span id="charCount">0</span><span class="char-total">/ 100</span><span class="char-hint" id="charHint">写一句就好</span></div>
+
+          <fieldset class="paper-choice">
+            <legend>挑一张信纸</legend>
+            <div class="swatches">
+              <label class="swatch swatch-0">
+                <input type="radio" name="variant" value="0" checked>
+                <span class="swatch-dot"></span><span class="swatch-name">奶油</span>
+              </label>
+              <label class="swatch swatch-1">
+                <input type="radio" name="variant" value="1">
+                <span class="swatch-dot"></span><span class="swatch-name">晚霞</span>
+              </label>
+              <label class="swatch swatch-2">
+                <input type="radio" name="variant" value="2">
+                <span class="swatch-dot"></span><span class="swatch-name">薄荷</span>
+              </label>
+              <label class="swatch swatch-3">
+                <input type="radio" name="variant" value="3">
+                <span class="swatch-dot"></span><span class="swatch-name">月光</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="editor-actions">
+            <button class="button button-gold save-button" id="saveCard" type="submit">
+              <span>把它贴到蛋糕上</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+            </button>
+            <button class="text-button cancel-button" id="cancelEdit" type="button">先不写了</button>
+          </div>
+          <p class="editor-note" id="editorNote">保存后会立刻出现在所有访客的蛋糕上。</p>
+        </div>
+
+        <aside class="editor-preview" aria-label="明信片预览">
+          <p class="preview-label">PREVIEW <span>预览</span></p>
+          <div class="preview-mount" id="previewMount"></div>
+          <p class="preview-caption">每一张明信片，都会被好好收下。</p>
+        </aside>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript">请启用 JavaScript，才能吹灭蜡烛并写下明信片。</div>
+  </noscript>
+
+  <audio id="bgm" src="audio/ruixing-coffee.m4a" loop preload="metadata" aria-hidden="true"></audio>
+  <script src="app.js?v=20261204h" defer></script>
+</body>
+</html>

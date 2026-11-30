@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: lizhenghao-19-birthday
+    runtime: docker
+    plan: starter
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+    disk:
+      name: postcards-data
+      mountPath: /app/data
+      sizeGB: 1
