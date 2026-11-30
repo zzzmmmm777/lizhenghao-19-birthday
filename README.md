@@ -95,14 +95,19 @@ npm start
 
 共享明信片依赖 Node 进程和可持久化的文件系统，**不能直接丢到 GitHub Pages 上获得共享留言**。如果部署到静态托管，页面会自动降级为每个访客各自的本机模式。
 
+GitHub 源码：[zzzmmmm777/lizhenghao-19-birthday](https://github.com/zzzmmmm777/lizhenghao-19-birthday)
+
 适合的方式：一台 Node 服务器、Render/Railway/Fly 之类支持持久磁盘的 Node 托管，或者 Docker。仓库里已经带了 `render.yaml`。
 
 ### Render Blueprint
 
-1. 把仓库连接到 Render，选择 **New → Blueprint**。
-2. 选中这个仓库，Render 会读取根目录的 `render.yaml`。
-3. 计划选择包含 **persistent disk** 的实例（配置文件里是 `starter`，需要绑定付款方式）。
-4. 部署完成后，Render 会给出一个 `https://*.onrender.com` 公网地址。
+一键入口：[在 Render 部署](https://render.com/deploy?repo=https://github.com/zzzmmmm777/lizhenghao-19-birthday)
+
+1. 用 GitHub 登录 Render，确认仓库和 Blueprint。
+2. 计划选择包含 **persistent disk** 的实例（配置文件里是 `starter`，需要绑定付款方式）。
+3. 部署完成后，Render 会给出一个 `https://*.onrender.com` 公网地址。
+
+也可以手动选择 **New → Blueprint**，再选这个仓库。
 
 `render.yaml` 已经把 `/app/data` 挂载为 1GB 持久磁盘，所以明信片和作者哈希不会在重启后丢失。免费实例没有持久磁盘，不适合这个共享留言版本。
 
